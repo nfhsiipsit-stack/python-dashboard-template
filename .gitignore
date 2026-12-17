@@ -219,5 +219,16 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
-# Streamlit
+# Streamlit secrets
 .streamlit/secrets.toml
+
+# Environment-specific secrets
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private datasets
+data/private/
